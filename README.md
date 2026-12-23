@@ -5,7 +5,7 @@
 
 CITOWNZ is an AI-powered city assistant designed to make everyday city-related information more accessible through natural conversations. Instead of switching between multiple platforms, users can simply ask questions and let the AI assistant find relevant information.
 
-Powered by **Mistral AI and LangChain**, CITOWNZ uses an agent-based architecture to understand user requests and invoke external tools when necessary.
+Powered by **Google AI and LangChain**, CITOWNZ uses an agent-based architecture to understand user requests and invoke external tools when necessary.
 
 ## ✨ Features
 
