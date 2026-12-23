@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+tavily-python
+langchain-mistralai
+langchain
+langgraph
