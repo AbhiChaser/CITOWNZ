@@ -54,7 +54,7 @@ CITOWNZ follows an AI-agent workflow:
         FastAPI Backend
                |
                v
-          Mistral AI
+             Gemini
                |
        Does it need a tool?
           /          \
