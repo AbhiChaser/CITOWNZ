@@ -23,7 +23,7 @@ Powered by **Google AI and LangChain**, CITOWNZ uses an agent-based architecture
 |---|---|
 | Frontend | React.js, Vite, CSS |
 | Backend | Python, FastAPI |
-| AI Model | Mistral AI (`mistral-small-2506`) |
+| AI Model | gemini-3.5-flash-lite |
 | AI Framework | LangChain / LangGraph |
 | Weather API | OpenWeather |
 | News Search | Tavily |
